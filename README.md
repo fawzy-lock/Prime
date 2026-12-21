@@ -3,7 +3,7 @@
 ## ١) الرفع على GitHub
 1. اعمل حساب على github.com ثم **New repository** باسم `prime` واختار **Public**.
 2. فك ضغط الملف، ثم **Add file ← Upload files** واسحب **محتويات** فولدر prime (مش الفولدر نفسه) وبعدين **Commit changes**.
-   لازم `index.html` يظهر في أول صفحة، وفولدر `icons` جنبه.
+   لازم `index.html` يظهر في أول صفحة، وصور الأيقونات `.png` جنبه.
 3. **Settings ← Pages**، وفي Branch اختار `main` و `/ (root)` ثم **Save**.
 4. استنى دقيقة أو اتنين. الرابط هيبقى: `https://USERNAME.github.io/prime/`
 5. افتح الرابط واتأكد إن التطبيق شغال.
@@ -24,7 +24,7 @@
 
 ## ملاحظات
 - بياناتك محفوظة على موبايلك بس. اعمل **تصدير** من الإعدادات كل فترة.
-- بعد أي تعديل في الملفات غيّر `prime-v1` في `sw.js` إلى `prime-v2` وهكذا، وافتح التطبيق مرتين.
+- بعد أي تعديل في الملفات زوّد رقم النسخة في `sw.js` (مثلاً `prime-v3`)، وافتح التطبيق مرتين.
 
 ---
 **English:** upload these files to a public GitHub repo, enable Pages (main / root), paste the URL into pwabuilder.com, and generate the Android package.

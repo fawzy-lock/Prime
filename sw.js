@@ -1,6 +1,6 @@
 // Change the version number whenever you edit any file, so phones get the update.
-const CACHE='prime-v1';
-const FILES=['./','index.html','style.css','app.js','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png'];
+const CACHE='prime-v2';
+const FILES=['./','index.html','style.css','app.js','manifest.webmanifest','icon-192.png','icon-512.png','maskable-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('prime-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
